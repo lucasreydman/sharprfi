@@ -158,7 +158,7 @@ npx vercel --prod # Deploy to production
 - **Roofed/retractable parks:** Weather is neutralized and the UI shows `Roof`
 - **Weather failure:** Factors default to 1.0; weather column shows `—`
 - **Preferences:** Temperature unit, wind unit, odds format, timezone — persisted in localStorage alongside the NRFI/YRFI mode
-- **Footer:** Links to lucasreydman.xyz, accented in the active view's color
+- **Footer:** Links to lucasreydman.com, accented in the active view's color
 - **Methodology math:** Formula blocks use smaller mobile typography so they stay visible without horizontal scrolling
 
 ---
